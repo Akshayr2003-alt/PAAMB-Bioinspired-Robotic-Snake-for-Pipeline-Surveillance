@@ -1,0 +1,16 @@
+# Web framework
+flask>=2.3,<4
+
+# Numerical & image processing
+numpy>=1.24,<2
+opencv-python>=4.8
+
+# HTTP client
+requests>=2.31
+
+# Machine learning (TensorFlow Lite)
+# Windows: use tensorflow; on Linux/macOS you can optionally use tflite-runtime instead
+tensorflow>=2.13
+
+# Alternative for Linux/macOS with smaller install footprint:
+# tflite-runtime>=2.13

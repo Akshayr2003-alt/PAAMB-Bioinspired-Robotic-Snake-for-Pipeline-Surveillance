@@ -1,0 +1,41 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Arduino / PlatformIO
+.pio/
+build/
+*.o
+*.a
+*.elf
+
+# Secrets — NEVER commit Wi-Fi credentials!
+secrets.h
+wifi_config.h
+
+# Model files (large)
+*.tflite
+!model.tflite
+*.pb
+*.h5
+
+# macOS
+.AppleDouble
+.AppleDB
+._*
+
+# Windows
+Thumbs.db
+desktop.ini
